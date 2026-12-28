@@ -1,0 +1,46 @@
+{
+  "name": "dsh-keep-awake",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keep Windows awake while DeepSeek Harness agents are running, and release after all agents are idle.",
+  "license": "GPL-3.0-only",
+  "author": "Jie Wu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hiwujie/dsh-keep-awake.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "keep-awake",
+    "windows",
+    "power"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --check index.js && node tests/keep-awake.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

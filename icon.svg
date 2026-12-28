@@ -1,0 +1,19 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-keep-awake-moon" x1="8" y1="10" x2="26" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+    <linearGradient id="dsh-keep-awake-slash" x1="10" y1="26" x2="26" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2B66D" />
+      <stop offset="1" stop-color="#D9823F" />
+    </linearGradient>
+    <mask id="dsh-keep-awake-moon-mask">
+      <rect width="36" height="36" fill="black" />
+      <circle cx="17" cy="19" r="9.5" fill="white" />
+      <circle cx="21.8" cy="14.6" r="8.4" fill="black" />
+    </mask>
+  </defs>
+  <rect width="36" height="36" fill="url(#dsh-keep-awake-moon)" mask="url(#dsh-keep-awake-moon-mask)" />
+  <path d="M9.5 27.5L26.5 10.5" stroke="url(#dsh-keep-awake-slash)" stroke-width="2.6" stroke-linecap="round" />
+</svg>

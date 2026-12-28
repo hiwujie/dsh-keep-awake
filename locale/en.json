@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Keep awake while working",
+    "description": "Keeps Windows awake while any DSH agent is running, and lets the system sleep again after all agents have been idle for a grace period. The screen may still turn off. Only works on Windows."
+  }
+}
